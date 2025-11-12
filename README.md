@@ -11,3 +11,4 @@ django-admin startproject config .
 python manage.py migrate
 python manage.py runserver
 # Django-back
+# Django-back
